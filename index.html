@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>岩田メディア研究所 | Iwata Media Lab</title>
+  <meta name="description" content="岩田メディア研究所（Iwata Media Lab）は、ライブ配信運営・デジタルマーケティング・アフィリエイト広告の3本柱で、個人と企業の成長を支援します。">
+  <meta name="format-detection" content="telephone=no">
+  <style>
+    body{margin:0;font-family:-apple-system,system-ui,Roboto,"Noto Sans JP",sans-serif;background:#0b0d12;color:#e8ebf1;line-height:1.6}
+    a{color:#5da8ff;text-decoration:none}
+    header{padding:14px 20px;border-bottom:1px solid rgba(255,255,255,.1);background:#121623;position:sticky;top:0;z-index:10}
+    header .title{font-weight:bold;font-size:18px}
+    .wrap{max-width:960px;margin:0 auto;padding:20px}
+    h1,h2,h3{margin:0 0 12px}
+    h2{font-size:22px;border-left:4px solid #5da8ff;padding-left:8px}
+    .hero{padding:40px 0}
+    .hero p{color:#9aa3b2}
+    .grid{display:grid;gap:18px}
+    @media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{background:#121623;padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,.08)}
+    footer{padding:20px;text-align:center;border-top:1px solid rgba(255,255,255,.1);color:#9aa3b2;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="title">岩田メディア研究所 / Iwata Media Lab</div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <p>岩田メディア研究所（Iwata Media Lab）は、オンラインを基盤にした事業の成長をサポートします。ライブ配信の運営、デジタル戦略、アフィリエイト広告を組み合わせ、成果に直結するソリューションを提供します。</p>
+    </section>
+
+    <section class="wrap">
+      <h2>サービス</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>ライブ配信運営</h3>
+          <p>配信企画・演出・収益化サポート。コンテンツ制作からファンコミュニティ構築までトータルで支援します。</p>
+        </div>
+        <div class="card">
+          <h3>デジタルマーケティング</h3>
+          <p>SNS運用、動画コンテンツ、ブランド構築。データ分析を基にした戦略でビジネスを成長させます。</p>
+        </div>
+        <div class="card">
+          <h3>アフィリエイト広告</h3>
+          <p>成果報酬型の広告運用を最適化。ウェブサイトやSNSを活用し、個人・企業の収益化をサポートします。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2>私たちについて</h2>
+      <p>「研究所」という名前には、常に学びと検証を繰り返し、進化するデジタル環境に適応していく姿勢を込めています。メディアと広告を軸に、個人や企業の挑戦を支えるパートナーであり続けます。</p>
+      <p><strong>代表：</strong>Lab Director　岩田 涼</p>
+      <p><strong>Instagram：</strong><a href="https://instagram.com/iwatalabinc" target="_blank">@iwatalabinc</a></p>
+    </section>
+
+    <section class="wrap">
+      <h2>お問い合わせ</h2>
+      <p>案件のご相談やお見積りは、以下フォームまたはInstagramのDMからご連絡ください。</p>
+      <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+        <p><input type="text" name="name" placeholder="お名前" required style="width:100%;padding:10px;border-radius:6px;border:none;margin-bottom:10px"></p>
+        <p><input type="email" name="email" placeholder="メールアドレス" required style="width:100%;padding:10px;border-radius:6px;border:none;margin-bottom:10px"></p>
+        <p><textarea name="message" placeholder="ご相談内容" required style="width:100%;padding:10px;border-radius:6px;border:none;height:120px"></textarea></p>
+        <p><button type="submit" style="padding:10px 20px;border:none;border-radius:6px;background:#5da8ff;color:#fff;font-weight:bold">送信する</button></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    © <span id="y"></span> 岩田メディア研究所 / Iwata Media Lab
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
